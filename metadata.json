@@ -1,0 +1,6 @@
+{
+  "name": "Photo Select Pro",
+  "description": "Professional photography client gallery and album selection app with Firebase Firestore, Google Sign-In, and Google Drive integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

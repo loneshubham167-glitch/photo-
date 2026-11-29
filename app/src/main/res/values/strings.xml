@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">Photo Select Pro</string>
+    <string name="brand_title">PHOTO SELECT PRO</string>
+    <string name="brand_tagline">Private Client Proofing &amp; Album Curation Studio</string>
+
+    <!-- Role Selection -->
+    <string name="role_photographer_title">Photographer Studio</string>
+    <string name="role_photographer_subtitle">Manage clients, Google Drive uploads, and album approvals</string>
+    <string name="role_client_title">Client Gallery</string>
+    <string name="role_client_subtitle">View your private event photos and curate your album</string>
+
+    <!-- Auth -->
+    <string name="photographer_login_title">Studio Sign In</string>
+    <string name="photographer_register_title">Create Studio Account</string>
+    <string name="client_login_title">Private Client Access</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="secure_logout">Secure Logout</string>
+
+    <!-- Dashboard -->
+    <string name="nav_dashboard">Studio</string>
+    <string name="nav_clients">Clients</string>
+    <string name="nav_upload">Upload</string>
+    <string name="nav_galleries">Galleries</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_client_home">Home</string>
+    <string name="nav_client_gallery">My Photos</string>
+    <string name="nav_client_selected">Selections</string>
+    <string name="nav_client_status">Status</string>
+
+    <!-- Actions -->
+    <string name="action_add_client">Add New Client</string>
+    <string name="action_create_event">Create New Event</string>
+    <string name="action_upload_photos">Upload Photos</string>
+    <string name="action_google_drive">Google Drive</string>
+    <string name="action_manage_gallery">Manage Gallery</string>
+    <string name="action_view_selections">Client Selections</string>
+    <string name="action_notifications">Notifications</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_submit_selection">Submit Final Selection</string>
+
+    <!-- Statuses -->
+    <string name="status_open">Selection Open</string>
+    <string name="status_selection_completed">Selection Completed</string>
+    <string name="status_editing_completed">Editing Completed</string>
+    <string name="status_album_completed">Album Completed</string>
+
+    <!-- Accessibility -->
+    <string name="cd_brand_logo">Photo Select Pro camera aperture logo</string>
+    <string name="cd_studio_hero">Photography studio darkroom camera banner</string>
+    <string name="cd_empty_gallery">Luxury fine-art photo album illustration</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_toggle_favorite">Toggle favorite selection</string>
+    <string name="cd_toggle_album">Toggle album selection</string>
+    <string name="cd_toggle_editing">Toggle editing selection</string>
+    <string name="cd_previous_photo">Previous photo</string>
+    <string name="cd_next_photo">Next photo</string>
+    <string name="cd_close_preview">Close full-screen preview</string>
+</resources>
